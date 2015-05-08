@@ -1,0 +1,25 @@
+Welcome to the TMS-fMRI wiki!
+
+Here is some information pertaining to timing of events and delays in the TMS system from Magventure and the Siemens scanner (3T Trio running the ep2d_neuro sequence). Timings were measured using a MagVenture MagProbe (with BNC connector) and a BK Precision 4052 oscilloscope.
+
+# Relevant MagVenture TMS Timing Numbers
+
+- Time from the trigger being sent to the MagVenture TMS (on trig-in port) to leading edge of TMS pulse: ~75 micro seconds.
+
+- Length of TMS pulse: ~215 micro seconds
+
+# Relevant ep2d_neuro sequence Timing numbers
+
+- First crusher mid point: 4.4 ms before the center of the fat sat RF pulse. 13.9 ms before the center of the slice select RF pulse.
+
+- Second crusher mid point: 4.4 ms after the center of the fat sat RF pulse. 5.2 ms before the center of the slice select RF pulse.
+
+- Each crusher is of duration 3.5 ms.
+
+The sequence used to obtain these numbers was set up with a .47 ms echo spacing, TE=24 ms, 3.0 mm slices with 64x64 matrix. I also used a couple different echo spacings and a couple different TEs always with the slice thickness fixed at 3.0 mm. The results are close for each and probably within the error associated with placing my cursor on an event in the simulation screen and reading the reported times. 
+
+
+
+
+
+
