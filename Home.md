@@ -10,7 +10,7 @@ Here is some information pertaining to timing of events and delays in the TMS sy
 
 - Length of TMS pulse: ~215 micro seconds
 
-### Relevant ep2d_neuro sequence Timing numbers
+### Relevant ep2d_neuro Sequence Timing numbers
 
 - First crusher mid point: 4.4 ms before the center of the fat sat RF pulse. 13.9 ms before the center of the slice select RF pulse.
 
