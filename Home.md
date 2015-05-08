@@ -18,6 +18,9 @@ Here is some information pertaining to timing of events and delays in the TMS sy
 
 - Each crusher is of duration 3.5 ms.
 
+![](https://cloud.githubusercontent.com/assets/11954174/7197267/c8bf0712-e493-11e4-9781-e700c90d420f.jpg)
+
+
 The sequence used to obtain these numbers was set up with a .47 ms echo spacing, TE=24 ms, 3.0 mm slices with 64x64 matrix. I also used a couple different echo spacings and a couple different TEs always with the slice thickness fixed at 3.0 mm. The results are close for each and probably within the error associated with placing my cursor on an event in the simulation screen and reading the reported times. 
 
 
