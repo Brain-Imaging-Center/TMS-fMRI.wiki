@@ -4,15 +4,18 @@ Welcome to the TMS-fMRI wiki!
 
 We have built a synchronization system that allows one to synchronize the MRI scanner EPI sequence acquisition with the MagVenture TMS unit units delivery of its biphasic magnetic field pulse. The hard real-time synchronization accuracy is better than 1 microseconds. Briefly (more details and code to follow), the system uses a microcontroller to detect (via a hardware interrupt) the TTL signal sent by the MRI scanner. At user prescribed times (relative to the detected TTL pulse) the microcontroller sends a 10 microsecond triggering signal to the MagVenture TMS system. The TMS system then outputs a single TMS pulse.
 
-Here is some information pertaining to timing of events and delays in the TMS system from Magventure and the Siemens scanner (3T Trio running the ep2d_neuro sequence). Timings were measured using a MagVenture MagProbe (with BNC connector) and a BK Precision 4052 oscilloscope.
+Here is some information pertaining to timing of events and delays in the TMS system from Magventure and the Siemens scanner (3T Trio running the ep2d_neuro sequence).
 
 ### Relevant MagVenture TMS Timing Numbers
+Timings were measured using a MagVenture MagProbe (with BNC connector) and a BK Precision 4052 oscilloscope.
 
 - Time from the trigger being sent to the MagVenture TMS (on trig-in port) to leading edge of TMS pulse: ~75 micro seconds.
 
 - Length of TMS pulse: ~215 micro seconds
 
 ### Relevant ep2d_neuro Sequence Timing numbers
+
+Timings were calculated using the POET sequence simulator which gives a precise graphical representation of the timing used in the actual sequence defined by its set of imaging parameters.
 
 - First crusher mid point: 4.4 ms before the center of the fat sat RF pulse. 13.9 ms before the center of the slice select RF pulse.
 
