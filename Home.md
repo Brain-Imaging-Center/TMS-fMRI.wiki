@@ -15,7 +15,7 @@ Timings were measured using a MagVenture MagProbe (with BNC connector) and a BK 
 
 ### Relevant ep2d_neuro Sequence Timing numbers
 
-Timings were calculated using the POET sequence simulator which gives a precise graphical representation of the timing used in the actual sequence defined by its set of imaging parameters.
+Timings for the crusher gradients (which are not seen in the oscilloscope tracing below) were calculated using the POET sequence simulator which gives a precise graphical representation of the timing used in the actual sequence defined by its set of imaging parameters. 
 
 - First crusher mid point: 4.4 ms before the center of the fat sat RF pulse. 13.9 ms before the center of the slice select RF pulse.
 
