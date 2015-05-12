@@ -39,6 +39,9 @@ The TTL pulse from the MRI scanner is a 5.0 volt signal whereas the Texas Instru
 - SN74LVC245AN level shifter (get a few spares)
 - perf board (cut so that there are 21 holes in each direction)
 - Red and green colored solid core wire and stranded wire
+- 2 20-pin female headers
+- 1 20-pin DIP IC socket
+- 4 10cm female-to-male jumper wipers (2 red, 2 green). Remove the black plastic part on the male end and carefully bend the male pin 90 degrees as can be seen in the images below.
 
 ![image 1](https://cloud.githubusercontent.com/assets/8884440/7596699/85c40582-f8a4-11e4-8739-3268ed59a013.jpg)
 
