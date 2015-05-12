@@ -49,7 +49,7 @@ The TTL pulse from the MRI scanner is a 5.0 volt signal whereas the Texas Instru
 
 ![image 3](https://cloud.githubusercontent.com/assets/8884440/7596705/94741766-f8a4-11e4-9b2e-81809d0e47e4.jpg)
 
-![image 4](https://cloud.githubusercontent.com/assets/8884440/7596708/9a4fc702-f8a4-11e4-985e-ef6fbde649e9.jpg)
+
 
 
 
