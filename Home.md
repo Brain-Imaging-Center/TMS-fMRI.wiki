@@ -31,7 +31,13 @@ Timings for the crusher gradients (which are not seen in the oscilloscope tracin
 The sequence used to obtain these numbers was set up with a .47 ms echo spacing, TE=24 ms, 3.0 mm slices with 64x64 matrix. I also used a couple different echo spacings and a couple different TEs always with the slice thickness fixed at 3.0 mm. The results are close for each and probably within the error associated with placing my cursor on an event in the simulation screen and reading the reported times. 
 
 
+![image 1](https://cloud.githubusercontent.com/assets/8884440/7596699/85c40582-f8a4-11e4-8739-3268ed59a013.jpg)
 
+![image 2](https://cloud.githubusercontent.com/assets/8884440/7596701/8b569b40-f8a4-11e4-9876-87677c82ccff.jpg)
+
+![image 3](https://cloud.githubusercontent.com/assets/8884440/7596705/94741766-f8a4-11e4-9b2e-81809d0e47e4.jpg)
+
+![image 4](https://cloud.githubusercontent.com/assets/8884440/7596708/9a4fc702-f8a4-11e4-985e-ef6fbde649e9.jpg)
 
 
 
