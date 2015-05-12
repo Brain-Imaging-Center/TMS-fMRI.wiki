@@ -36,12 +36,13 @@ The TTL pulse from the MRI scanner is a 5.0 volt signal whereas the Texas Instru
 
 ##### Parts list
 
-- SN74LVC245AN level shifter (get a few spares)
-- perf board (cut so that there are 21 holes in each direction)
-- Red and green colored solid core wire and stranded wire
+- SN74LVC245AN level shifter: This is the level-shifter integrated circuit (get a few spares)
+- perf board with solder pads on one side (cut so that there are 21 holes in each direction)
+- Red and green colored solid core wire (for onboard connections) and stranded wire (for connections mounted on the enclosure box.
 - 2 20-pin female headers
-- 1 20-pin DIP IC socket
+- 1 20-pin DIP IC socket. This socket will hold the level-shifter IC. If you burn one out you can easily replace it if you use a socket.
 - 4 10cm female-to-male jumper wipers (2 red, 2 green). Remove the black plastic part on the male end and carefully bend the male pin 90 degrees as can be seen in the images below.
+- 1 enclosure box approximately  6.2 X 3.75 X 1.4 inches. Hammond Manufacturing makes a good one and the part number is 1598ABK.
 
 ![image 1](https://cloud.githubusercontent.com/assets/8884440/7596699/85c40582-f8a4-11e4-8739-3268ed59a013.jpg)
 
