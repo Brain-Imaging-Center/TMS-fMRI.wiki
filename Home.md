@@ -32,6 +32,14 @@ The sequence used to obtain these numbers was set up with a .47 ms echo spacing,
 
 ### Building the Level-Shifter Circuit Board
 
+The TTL pulse from the MRI scanner is a 5.0 volt signal whereas the Texas Instruments Hercules microcontroller board is a 3.3 volt system. Sending 5.0 volt signals to the board can destroy the input ports so we need to convert the 5.0 volt TTL to a 3.3 volt signal which will then be input to the Hercules board. Below you can find a parts list, circuit diagram and images of a level shifter booster pack that I built for this purpose.
+
+#### Parts list
+
+- SN74LVC245AN level shifter (get a few spares)
+- perf board (cut so that there are 21 holes in each direction)
+-
+
 ![image 1](https://cloud.githubusercontent.com/assets/8884440/7596699/85c40582-f8a4-11e4-8739-3268ed59a013.jpg)
 
 ![image 2](https://cloud.githubusercontent.com/assets/8884440/7596701/8b569b40-f8a4-11e4-9876-87677c82ccff.jpg)
